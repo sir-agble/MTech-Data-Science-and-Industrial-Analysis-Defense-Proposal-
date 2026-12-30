@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1798634125.55709 "c:/Users/Agble/Desktop/The Mega Office/MTech Data Science/Thesis/Presentation/MAS_Beamer_Template.tex" "MAS_Beamer_Template.pdf" "MAS_Beamer_Template" 1798634130.69352 0
+["pdflatex"] 1798634755.80962 "c:/Users/Agble/Desktop/The Mega Office/MTech Data Science/Thesis/Presentation/MAS_Beamer_Template.tex" "MAS_Beamer_Template.pdf" "MAS_Beamer_Template" 1798634759.80087 0
   "C:/Users/Agble/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1798632694 82686 2381c3433487640bf26aa76a10db7eb2 ""
   "C:/Users/Agble/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1798434175 13430694 a377c7c557512c9f4fc05b9920a5025d ""
   "C:/Users/Agble/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc" 1458473887 4993 80dc9bab7f31fb78a000ccfed0e27cab ""
@@ -216,17 +216,17 @@
   "C:/Users/Agble/AppData/Local/Programs/MiKTeX/tex/latex/translator/translator.sty" 1622471510 8765 56d370785f0143111ff9898b5adfe08e ""
   "C:/Users/Agble/AppData/Local/Programs/MiKTeX/tex/latex/url/url.sty" 1388490452 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
   "C:/Users/Agble/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
-  "MAS_Beamer_Template.aux" 1798634130 7432 86de6405b5bcc41d70c5718f92072253 "pdflatex"
-  "MAS_Beamer_Template.nav" 1798634130 3779 c2c76012964bfdab135f11d519a726c2 "pdflatex"
-  "MAS_Beamer_Template.out" 1798634130 876 5d59cef3b247fcd4fa9a99104d7454f2 "pdflatex"
-  "MAS_Beamer_Template.tex" 1798634091 9528 774199dd034c307923ee0d12aab34453 ""
-  "MAS_Beamer_Template.toc" 1798634130 322 1ffc34723aa8966b0eb8e32c31633d3f "pdflatex"
+  "MAS_Beamer_Template.aux" 1798634759 7432 86de6405b5bcc41d70c5718f92072253 "pdflatex"
+  "MAS_Beamer_Template.nav" 1798634759 3779 c2c76012964bfdab135f11d519a726c2 "pdflatex"
+  "MAS_Beamer_Template.out" 1798634759 876 5d59cef3b247fcd4fa9a99104d7454f2 "pdflatex"
+  "MAS_Beamer_Template.tex" 1798634755 9536 ca0702fa9605c56ca7c0b46808a4de69 ""
+  "MAS_Beamer_Template.toc" 1798634759 322 1ffc34723aa8966b0eb8e32c31633d3f "pdflatex"
   "assets/academic_placeholder.jpg" 1798634091 509634 2ffb86a75f646c7a4d99eba4154653c9 ""
   "assets/atu_aerial.jpg" 1798634091 11631 fdc4d846dc8f7b6c52cab31c5d43ec92 ""
   "assets/atu_gate.jpg" 1798634091 10817 3febafbc8c6fbf8d86d73c3ffaaef8cd ""
   "assets/atu_logo.png" 1798634091 16258 53028e1ab53854446ae3b30856b20b18 ""
   "beamerthemeATUFASMAS.sty" 1798634091 14822 a8baa3a165775f47b4dc7e70058d3288 ""
-  "c:/Users/Agble/Desktop/The Mega Office/MTech Data Science/Thesis/Presentation/MAS_Beamer_Template.tex" 1798634091 9528 774199dd034c307923ee0d12aab34453 ""
+  "c:/Users/Agble/Desktop/The Mega Office/MTech Data Science/Thesis/Presentation/MAS_Beamer_Template.tex" 1798634755 9536 ca0702fa9605c56ca7c0b46808a4de69 ""
   (generated)
   "MAS_Beamer_Template.aux"
   "MAS_Beamer_Template.fls"
