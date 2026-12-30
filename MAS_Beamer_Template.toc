@@ -1,0 +1,6 @@
+\beamer@sectionintoc {1}{Introduction}{3}{0}{1}
+\beamer@sectionintoc {2}{Literature Review}{8}{0}{2}
+\beamer@sectionintoc {3}{Methodology}{11}{0}{3}
+\beamer@sectionintoc {4}{Results and Discussion}{15}{0}{4}
+\beamer@sectionintoc {5}{Conclusion and Recommendations}{19}{0}{5}
+\beamer@sectionintoc {6}{References}{24}{0}{6}

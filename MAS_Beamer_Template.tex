@@ -1,0 +1,307 @@
+\documentclass[aspectratio=169]{beamer}
+\usepackage{beamerthemeATUFASMAS}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{array}
+\usepackage{ragged2e}
+\usepackage{graphicx}
+\usepackage[authoryear,round]{natbib} % Author-year in-text citations: \citep{} and \citet{}
+
+% -----------------------------------------------------------
+% EDIT THESE FIELDS FOR YOUR PRESENTATION
+% -----------------------------------------------------------
+\title{ACADEMIC PRESENTATION TITLE GOES HERE:\\A CLEAR AND CONCISE SUBTITLE}
+\setATUPresenter{Simon Dovia}
+\setATUPresenterRole{BTech Statistics}
+\setATUSupervisor{Mr. K. O. Edusei}
+\setATUCourse{Thesis Defense}
+\setATUDate{24 September 2026}
+\setATUFaculty{FACULTY OF APPLIED SCIENCES}
+\setATUDepartment{APPLIED MATHEMATICS \& STATISTICS DEPARTMENT}
+\setATUFooterName{Simon Dovia}
+
+\begin{document}
+
+% 1/20
+\ATUTitleFrame
+
+% Outline slide without numbering
+\ATUOutlineFrame
+
+\section{Introduction}
+
+% 3/20
+\begin{frame}{BACKGROUND}
+\justifying
+A good academic presentation begins by explaining the context clearly. Use this space to introduce the topic, define important terms, and explain why the subject matters to the department, industry, or wider society. For example, a clear research design helps connect the problem, objectives, methods, and interpretation \citep{creswell2018}.
+
+\vspace{0.30cm}
+\begin{itemize}
+  \item Start with one or two strong sentences that frame the problem.
+  \item Keep paragraphs short and readable for the audience.
+  \item Use keywords in bold only when they help the audience follow the logic.
+\end{itemize}
+\end{frame}
+
+% 4/20
+\begin{frame}{PROBLEM STATEMENT}
+\begin{block}{Central issue}
+State the specific gap, challenge, or question your presentation addresses. Avoid broad wording; make the issue measurable or clearly observable.
+\end{block}
+\vspace{0.25cm}
+\begin{itemize}
+  \item What is currently known?
+  \item What remains unclear or under-explored?
+  \item Why does this matter for students, lecturers, practitioners, or policy makers?
+\end{itemize}
+\end{frame}
+
+% 5/20
+\begin{frame}{AIM AND OBJECTIVES}
+\textbf{Aim:} To demonstrate how an academic presentation can be structured using the ATU FAS--MAS Beamer template.
+
+\vspace{0.25cm}
+\textbf{Specific objectives}
+\begin{enumerate}
+  \item Present the background and justification for the study.
+  \item Explain the method or analytical approach used.
+  \item Summarise key findings using tables, figures, and short interpretation.
+  \item Provide conclusions and recommendations supported by evidence.
+\end{enumerate}
+\end{frame}
+
+% 6/20
+\begin{frame}{RESEARCH QUESTIONS}
+\begin{enumerate}
+  \item What is the main phenomenon, process, or outcome being studied?
+  \item Which factors or variables are expected to influence the outcome?
+  \item How can the findings be interpreted in relation to existing literature?
+\end{enumerate}
+
+\vspace{0.35cm}
+\begin{block}{Tip for students}
+Each research question should connect directly to an objective, method, result, and conclusion.
+\end{block}
+\end{frame}
+
+\section{Literature Review}
+
+% 7/20
+\begin{frame}{BRIEF LITERATURE CONTEXT}
+\begin{itemize}
+  \item Summarise only the most relevant studies, theories, or models.
+  \item Group related ideas instead of listing many unrelated papers.
+  \item End the literature slide by showing the gap your work addresses.
+\end{itemize}
+
+\vspace{0.35cm}
+\begin{block}{Example sentence}
+\citet{tufte2001} emphasised the importance of displaying quantitative information clearly. In academic presentations, this means choosing tables, figures, and diagrams that support the argument instead of decorating the slide.
+\end{block}
+\end{frame}
+
+% 8/20
+\begin{frame}{CONCEPTUAL FRAMEWORK}
+\centering
+\begin{tabular}{>{\centering\arraybackslash}p{3.5cm} >{\centering\arraybackslash}p{3.5cm} >{\centering\arraybackslash}p{3.5cm}}
+\toprule
+\textbf{Inputs} & \textbf{Process} & \textbf{Output} \\
+\midrule
+Data sources, theory, literature & Cleaning, analysis, interpretation & Findings, recommendations, report \\
+\bottomrule
+\end{tabular}
+
+\vspace{0.45cm}
+\justifying
+Use this slide to show how the main ideas in the presentation are connected. You may replace the table with a diagram, model, or workflow.
+\end{frame}
+
+\section{Methodology}
+
+% 9/20
+\begin{frame}{METHODOLOGY}
+\begin{columns}[T,onlytextwidth]
+\column{0.48\textwidth}
+\textbf{Design}
+\begin{itemize}
+  \item Quantitative / qualitative / mixed method
+  \item Cross-sectional / experimental / case study
+\end{itemize}
+\textbf{Sample}
+\begin{itemize}
+  \item Population and sampling approach
+  \item Inclusion and exclusion criteria
+\end{itemize}
+\column{0.48\textwidth}
+\textbf{Analysis}
+\begin{itemize}
+  \item Descriptive statistics
+  \item Inferential tests or models
+  \item Visualisation and interpretation
+\end{itemize}
+\textbf{Software}
+\begin{itemize}
+  \item Excel, R, Python, SPSS, Stata, or MATLAB
+\end{itemize}
+\end{columns}
+\end{frame}
+
+% 10/20
+\begin{frame}{DATA COLLECTION}
+\begin{itemize}
+  \item Describe the source of the data and the period covered.
+  \item Explain how reliability, validity, or accuracy was checked.
+  \item Mention any ethical issues, permissions, or confidentiality steps.
+\end{itemize}
+
+\vspace{0.35cm}
+\begin{block}{Good practice}
+Do not overload the slide with raw data. Place detailed questionnaires, instruments, or long tables in the appendix.
+\end{block}
+\end{frame}
+
+% 11/20
+\begin{frame}{DATA ANALYSIS PLAN}
+\begin{enumerate}
+  \item Clean and code the dataset.
+  \item Summarise the main variables with tables and graphs.
+  \item Apply the appropriate statistical or computational method.
+  \item Interpret the findings in relation to the objectives.
+  \item Report limitations and implications honestly.
+\end{enumerate}
+
+\vspace{0.30cm}
+\justifying
+For statistical work, explain why the selected method fits the data and the research question \citep{field2018}.
+\end{frame}
+
+\section{Results and Discussion}
+
+% 12/20
+\begin{frame}{SAMPLE RESULTS TABLE}
+\begin{table}
+\centering
+\small
+\begin{tabular}{lccc}
+\toprule
+\textbf{Programme} & \textbf{Registered} & \textbf{Passed} & \textbf{Pass rate} \\
+\midrule
+BTech Statistics & 120 & 104 & 86.7\% \\
+HND Statistics & 95 & 81 & 85.3\% \\
+Diploma Programme & 64 & 58 & 90.6\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\vspace{0.20cm}
+\justifying
+After each table, add one or two sentences explaining the main message. Avoid reading every number aloud.
+\end{frame}
+
+% 13/20
+\begin{frame}{SAMPLE FIGURE OR IMAGE SLIDE}
+\begin{columns}[T,onlytextwidth]
+\column{0.55\textwidth}
+\includegraphics[width=\linewidth,height=4.4cm,keepaspectratio]{assets/academic_placeholder.jpg}
+\column{0.41\textwidth}
+\textbf{Illustration placeholder}
+\begin{itemize}
+  \item Replace this image with a chart, laboratory photo, field image, or dashboard screenshot.
+  \item Use a short caption and explain the insight clearly.
+  \item Ensure images are readable from the back of the room.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+% 14/20
+\begin{frame}{DISCUSSION}
+\begin{itemize}
+  \item Interpret the results rather than repeating them.
+  \item Compare your findings with previous work or expected patterns.
+  \item Explain any unexpected result carefully and avoid overclaiming.
+  \item Show how the result connects to the original objectives.
+\end{itemize}
+\end{frame}
+
+\section{Conclusion and Recommendations}
+
+% 15/20
+\begin{frame}{CONCLUSION}
+	\begin{block}{Main conclusion}
+		Write a clear final message that answers the main aim of the presentation.
+	\end{block}
+	\vspace{0.25cm}
+	\begin{itemize}
+		\item One slide is usually enough for the conclusion.
+		\item Do not introduce completely new evidence here.
+		\item Leave the audience with the strongest takeaway.
+	\end{itemize}
+\end{frame}
+
+
+% 16/20
+\begin{frame}{RECOMMENDATIONS}
+	\begin{enumerate}
+		\item State practical recommendations that follow directly from the findings.
+		\item Separate evidence-based recommendations from personal opinion.
+		\item Identify who should act on each recommendation, where necessary.
+	\end{enumerate}
+\end{frame}
+
+% 17/20
+\begin{frame}{LIMITATIONS}
+\begin{itemize}
+  \item Sample size, missing data, measurement error, or limited study period.
+  \item Constraints in software, instruments, or access to respondents.
+  \item Scope limitations that affect generalisation of the findings.
+\end{itemize}
+
+\vspace{0.35cm}
+\begin{block}{Professional tone}
+Limitations should show academic honesty, not weakness.
+\end{block}
+\end{frame}
+
+% 18/20
+\begin{frame}{FUTURE WORK}
+\begin{itemize}
+  \item Extend the study to a larger sample or different setting.
+  \item Add more variables, longer time periods, or stronger validation.
+  \item Develop dashboards, reproducible code, or teaching resources.
+\end{itemize}
+\end{frame}
+
+\section{References}
+
+% 19/20
+\begin{frame}[allowframebreaks]{REFERENCES}
+\footnotesize
+\begin{thebibliography}{99}
+
+\bibitem[Creswell and Creswell(2018)]{creswell2018}
+Creswell, J. W. and Creswell, J. D. (2018).
+\textit{Research Design: Qualitative, Quantitative, and Mixed Methods Approaches}.
+Sage.
+
+\bibitem[Field(2018)]{field2018}
+Field, A. (2018).
+\textit{Discovering Statistics Using IBM SPSS Statistics}.
+Sage.
+
+\bibitem[Tufte(2001)]{tufte2001}
+Tufte, E. R. (2001).
+\textit{The Visual Display of Quantitative Information}.
+Graphics Press.
+
+\bibitem[Wickham and Grolemund(2016)]{wickham2016}
+Wickham, H. and Grolemund, G. (2016).
+\textit{R for Data Science}.
+O'Reilly.
+
+\end{thebibliography}
+\end{frame}
+
+% 20/20
+\ATUThankYouFrame
+
+\end{document}
